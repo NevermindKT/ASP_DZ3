@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NEVERMIND\\source\\repos\\MVCDZ1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D006C62A-77D6-499D-B7DF-ADC6B8C38179}|MVCDZ1\\MVCDZ1.csproj|c:\\users\\nevermind\\source\\repos\\mvcdz1\\mvcdz1\\models\\aplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D006C62A-77D6-499D-B7DF-ADC6B8C38179}|MVCDZ1\\MVCDZ1.csproj|solutionrelative:mvcdz1\\models\\aplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D006C62A-77D6-499D-B7DF-ADC6B8C38179}|MVCDZ1\\MVCDZ1.csproj|c:\\users\\nevermind\\source\\repos\\mvcdz1\\mvcdz1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D006C62A-77D6-499D-B7DF-ADC6B8C38179}|MVCDZ1\\MVCDZ1.csproj|solutionrelative:mvcdz1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D006C62A-77D6-499D-B7DF-ADC6B8C38179}|MVCDZ1\\MVCDZ1.csproj|c:\\users\\nevermind\\source\\repos\\mvcdz1\\mvcdz1\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D006C62A-77D6-499D-B7DF-ADC6B8C38179}|MVCDZ1\\MVCDZ1.csproj|solutionrelative:mvcdz1\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D006C62A-77D6-499D-B7DF-ADC6B8C38179}|MVCDZ1\\MVCDZ1.csproj|c:\\users\\nevermind\\source\\repos\\mvcdz1\\mvcdz1\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D006C62A-77D6-499D-B7DF-ADC6B8C38179}|MVCDZ1\\MVCDZ1.csproj|solutionrelative:mvcdz1\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D006C62A-77D6-499D-B7DF-ADC6B8C38179}|MVCDZ1\\MVCDZ1.csproj|c:\\users\\nevermind\\source\\repos\\mvcdz1\\mvcdz1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D006C62A-77D6-499D-B7DF-ADC6B8C38179}|MVCDZ1\\MVCDZ1.csproj|solutionrelative:mvcdz1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVCDZ1\\MVCDZ1\\Models\\AplicationDBContext.cs",
+              "RelativeDocumentMoniker": "MVCDZ1\\Models\\AplicationDBContext.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVCDZ1\\MVCDZ1\\Models\\AplicationDBContext.cs",
+              "RelativeToolTip": "MVCDZ1\\Models\\AplicationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:43:52.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVCDZ1\\MVCDZ1\\Program.cs",
+              "RelativeDocumentMoniker": "MVCDZ1\\Program.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVCDZ1\\MVCDZ1\\Program.cs",
+              "RelativeToolTip": "MVCDZ1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:22:49.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVCDZ1\\MVCDZ1\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "MVCDZ1\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVCDZ1\\MVCDZ1\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "MVCDZ1\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwDIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T12:35:58.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVCDZ1\\MVCDZ1\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "MVCDZ1\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVCDZ1\\MVCDZ1\\Models\\Product.cs",
+              "RelativeToolTip": "MVCDZ1\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:22:47.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVCDZ1\\MVCDZ1\\appsettings.json",
+              "RelativeDocumentMoniker": "MVCDZ1\\appsettings.json",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVCDZ1\\MVCDZ1\\appsettings.json",
+              "RelativeToolTip": "MVCDZ1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-19T13:22:39.133Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

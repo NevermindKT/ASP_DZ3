@@ -1,0 +1,9 @@
+C:\Users\NEVERMIND\source\repos\MVCDZ1\MVCDZ1\obj\Debug\net9.0\MVCDZ1.csproj.AssemblyReference.cache
+C:\Users\NEVERMIND\source\repos\MVCDZ1\MVCDZ1\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\NEVERMIND\source\repos\MVCDZ1\MVCDZ1\obj\Debug\net9.0\MVCDZ1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NEVERMIND\source\repos\MVCDZ1\MVCDZ1\obj\Debug\net9.0\MVCDZ1.AssemblyInfoInputs.cache
+C:\Users\NEVERMIND\source\repos\MVCDZ1\MVCDZ1\obj\Debug\net9.0\MVCDZ1.AssemblyInfo.cs
+C:\Users\NEVERMIND\source\repos\MVCDZ1\MVCDZ1\obj\Debug\net9.0\MVCDZ1.csproj.CoreCompileInputs.cache
+C:\Users\NEVERMIND\source\repos\MVCDZ1\MVCDZ1\obj\Debug\net9.0\MVCDZ1.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\NEVERMIND\source\repos\MVCDZ1\MVCDZ1\obj\Debug\net9.0\MVCDZ1.RazorAssemblyInfo.cache
+C:\Users\NEVERMIND\source\repos\MVCDZ1\MVCDZ1\obj\Debug\net9.0\MVCDZ1.RazorAssemblyInfo.cs
